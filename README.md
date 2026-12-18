@@ -12,26 +12,26 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Quantitative Analyst, Private Credit | New York | 1+ yr | 2026-12-17 |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Quantitative Analyst, Private Credit | New York | 1+ yr | 2026-12-18 |
 | [Apollo Global Management](https://www.bellavego.com/firms/apollo-global-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Associate, Corporate Direct Lending Underwriting | New York | 1+ yr | 2026-12-16 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Associate, Infrastructure Debt | New York | 2+ yrs | 2026-12-13 |
+| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Vice President, Special Situations, US Direct Lending PMG | New York | 5+ yrs | 2026-12-11 |
 | Golub Capital | Analyst (or Associate) - Direct Lending | Chicago +more | 1+ yr | 2026-12-11 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Vice President, Credit, Direct Lending | Boston | 5+ yrs | 2026-12-11 |
-| [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Vice President, Special Situations, US Direct Lending PMG | New York | 5+ yrs | 2026-12-11 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Associate, Credit, US Direct Lending | New York | 5+ yrs | 2026-12-11 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Associate, Credit, US Direct Lending | Los Angeles | 5+ yrs | 2026-12-11 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Blackstone Credit & Insurance - Liquid Credit Strategies, Credit Research Analyst, Princip | New York | 8+ yrs | 2026-12-10 |
-| [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Credit Secondaries Analyst - Strategic Partners | New York | New Grad | 2026-12-10 |
+| [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Credit Secondaries Analyst - Strategic Partners | New York | 0-2 yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Asset & Wealth Management, Private Credit, Strategic Capital Management, Associate - New Y | New York | 2+ yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Asset & Wealth Management, Private Credit, Investment Grade Corporate Credit, Vice Preside | New York | 5+ yrs | 2026-12-10 |
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Credit Secondaries Managing Director / Principal - Strategic Partners | New York | 10+ yrs | 2026-12-10 |
-| Carlyle Group | Investment Associate, Private Credit Secondaries and Structured Capital Solutions | New York | 2+ yrs | 2026-12-05 |
+| [Carlyle Group](https://www.bellavego.com/firms/carlyle-group?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Investment Associate, Private Credit Secondaries and Structured Capital Solutions | New York | 2+ yrs | 2026-12-05 |
 | [KKR](https://www.bellavego.com/firms/kkr?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | C&M - US Credit Solutions Group (Private Credit/Direct Lending) - Associate/Analyst | New York | 3+ yrs | 2026-12-02 |
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Sponsor Finance & Direct Lending - Vice President / Associate - New York | New York | 5+ yrs | 2026-11-25 |
 | [Franklin Templeton](https://www.bellavego.com/firms/franklin-templeton?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Head of Franklin Crypto Private Credit | New York | 10+ yrs | 2026-11-24 |
 | [Bain Capital](https://www.bellavego.com/firms/bain-capital/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | 2028 Special Situations Summer Analyst | Boston | 2028 Summer Intern | 2026-11-20 |
 | [Bain Capital](https://www.bellavego.com/firms/bain-capital/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | 2028 Credit Summer Analyst | Boston | 2028 Summer Intern | 2026-11-20 |
-| Carlyle Group | 2-Year Associate, Direct Lending (Summer 2027) | New York | 2027 FT Grad | 2026-11-18 |
+| [Carlyle Group](https://www.bellavego.com/firms/carlyle-group?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | 2-Year Associate, Direct Lending (Summer 2027) | New York | 2027 FT Grad | 2026-11-18 |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | 2027 Private Debt Summer Senior Associate | New York | 2027 FT Grad | 2026-11-02 |
 
 ## How this list works
