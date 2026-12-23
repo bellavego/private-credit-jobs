@@ -1,6 +1,6 @@
 # Private Credit and Direct Lending Jobs
 
-**38 open roles at 20 employers** · updated December 22, 2026
+**38 open roles at 20 employers** · updated December 23, 2026
 
 Private credit, direct lending and credit investing roles at alternative asset managers and BDCs.
 
