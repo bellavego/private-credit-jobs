@@ -1,6 +1,6 @@
 # Private Credit and Direct Lending Jobs
 
-**44 open roles at 24 employers** · updated December 23, 2026
+**44 open roles at 24 employers** · updated December 24, 2026
 
 Private credit, direct lending and credit investing roles at alternative asset managers and BDCs.
 
@@ -65,7 +65,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
