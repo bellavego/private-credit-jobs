@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs).
 
@@ -18,9 +18,9 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Summer Analyst (Undergraduate) | New York | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
-| *Members only* | Summer Analyst MBA | New York | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
-| *Members only* | Systematic Credit Strategies Research - Associate | New York | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
+| *Members only* | Summer Analyst (Undergraduate) | New York | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=private-credit&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
+| *Members only* | Summer Analyst MBA | New York | Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=private-credit&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
+| *Members only* | Systematic Credit Strategies Research - Associate | New York | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-credit&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Analyst/Associate, Special Situations Credit Fund (NYC) | New York | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-special-situations-credit-fund-nyc-3a0fb51?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Analyst/Associate, Opportunistic Credit Fund (NYC) | New York City | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-opportunistic-credit-fund-nyc-0e3629d?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Credit Investment Analyst, Opportunistic Credit Fund (NYC) | New York City | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-credit-investment-analyst-opportunistic-credit-fund-nyc-89cdb28?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
