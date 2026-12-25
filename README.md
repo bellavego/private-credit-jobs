@@ -2,9 +2,9 @@
 
 Private credit, direct lending and credit investing roles at alternative asset managers and BDCs.
 
-**44 open postings from 24 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs)
+**44 open postings from 24 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs)
 
-**5** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) see them now.
+**4** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) see them now.
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Private credit, direct lending and credit investing roles at alternative asset m
 | *New* | Senior Associate, Private Credit Investment Analytics | Addison, TX +2 | 4+ yrs | $141K-$206K | 2026-12-24 | [Opens Dec 27](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | *New* | Summer Analyst (Undergraduate) | New York, NY | Internship |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/finance/entry-level/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | *New* | Summer Analyst MBA | New York, NY | Internship |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/finance/entry-level/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
-| *New* | Systematic Credit Strategies Research - Associate | New York, NY | 2+ yrs | $115K-$180K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
+| [SMBC](https://www.bellavego.com/firms/smbc?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Systematic Credit Strategies Research - Associate | New York, NY | 2+ yrs | $115K-$180K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/smbc-systematic-credit-strategies-research-associate-b4a4ab5?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Analyst/Associate, Special Situations Credit Fund (NYC) | New York, NY | 2+ yrs (est.) |  | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-special-situations-credit-fund-nyc-3a0fb51?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Analyst/Associate, Opportunistic Credit Fund (NYC) | New York, NY | 2+ yrs (est.) |  | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-opportunistic-credit-fund-nyc-0e3629d?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) | Credit Investment Analyst, Opportunistic Credit Fund (NYC) | New York, NY | 0-2 yrs (est.) |  | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-credit-investment-analyst-opportunistic-credit-fund-nyc-89cdb28?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs) |
