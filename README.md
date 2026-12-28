@@ -2,9 +2,9 @@
 
 Private credit, direct lending and credit investing roles at alternative asset managers and BDCs.
 
-**47 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
+**48 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
-Jump to: [First jobs, 0-2 years (6)](#first-jobs-0-2-years-6) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (22)](#2-5-years-22) · [6+ years and senior titles (8)](#6-years-and-senior-titles-8)
+Jump to: [First jobs, 0-2 years (6)](#first-jobs-0-2-years-6) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (23)](#2-5-years-23) · [6+ years and senior titles (8)](#6-years-and-senior-titles-8)
 
 **Closing in the next 14 days (1 job)**
 
@@ -22,9 +22,9 @@ Jump to: [First jobs, 0-2 years (6)](#first-jobs-0-2-years-6) · [Internships an
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [2027 Finance New Grad and Entry-Level Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**49 open postings from 26 employers on our board** (47 different jobs; some are posted once per office).
+**50 open postings from 27 employers on our board** (48 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Bain Capital (2), Carlyle Group (2), Goldman Sachs (2). 34 postings state pay.
+**Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Bain Capital (2), Carlyle Group (2), Goldman Sachs (2). 35 postings state pay.
 
 ## First jobs, 0-2 years (6)
 
@@ -53,11 +53,12 @@ Jump to: [First jobs, 0-2 years (6)](#first-jobs-0-2-years-6) · [Internships an
 | [Bain Capital](https://www.bellavego.com/firms/bain-capital/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [2028 Special Situations Summer Analyst](https://www.bellavego.com/jobs/bain-capital-2028-special-situations-summer-analyst-244a0f2?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | Boston, MA | Summer 2028 | $109K | Nov 24 | [Apply](https://www.bellavego.com/jobs/bain-capital-2028-special-situations-summer-analyst-244a0f2?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Bain Capital](https://www.bellavego.com/firms/bain-capital?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Summer Analyst, Special Situations Investing](https://www.bellavego.com/jobs/bain-capital-via-growth-equity-interview-summer-analyst-special-situations-investing-6cd04b0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | Boston, MA | Internship |  | Nov 22 | [Apply](https://www.bellavego.com/jobs/bain-capital-via-growth-equity-interview-summer-analyst-special-situations-investing-6cd04b0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 
-## 2-5 years (22)
+## 2-5 years (23)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | [National Life Group](https://www.bellavego.com/firms/national-life-group?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Senior Associate, Private Credit Investment Analytics](https://www.bellavego.com/jobs/national-life-group-senior-associate-private-credit-investment-analytics-9e5a84d?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | Addison, TX +2 | 4+ yrs | $141K-$206K | Dec 24 | [Apply](https://www.bellavego.com/jobs/national-life-group-senior-associate-private-credit-investment-analytics-9e5a84d?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
+| [ORIX Corporation USA](https://www.bellavego.com/firms/orix-corporation-usa?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Senior Associate, ABF/Asset-Backed Finance / Structured Credit](https://www.bellavego.com/jobs/orix-corporation-usa-senior-associate-abf-asset-backed-finance-structured-credit-d0e0d40?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 3+ yrs | $120K-$140K | Dec 23 | [Apply](https://www.bellavego.com/jobs/orix-corporation-usa-senior-associate-abf-asset-backed-finance-structured-credit-d0e0d40?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [SMBC](https://www.bellavego.com/firms/smbc?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Systematic Credit Strategies Research - Associate](https://www.bellavego.com/jobs/smbc-systematic-credit-strategies-research-associate-b4a4ab5?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 2+ yrs | $115K-$180K | Dec 22 | [Apply](https://www.bellavego.com/jobs/smbc-systematic-credit-strategies-research-associate-b4a4ab5?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Rothschild](https://www.bellavego.com/firms/rothschild?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Five Arrows, Credit Analyst, California (Manhattan Beach)](https://www.bellavego.com/jobs/rothschild-five-arrows-credit-analyst-california-manhattan-beach-fd099db?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | Manhattan Beach, CA | 3+ yrs | $150K-$180K | Dec 22 | [Apply](https://www.bellavego.com/jobs/rothschild-five-arrows-credit-analyst-california-manhattan-beach-fd099db?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Analyst/Associate, Special Situations Credit Fund (NYC)](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-special-situations-credit-fund-nyc-3a0fb51?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 2+ yrs (est.) |  | Dec 19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-analyst-associate-special-situations-credit-fund-nyc-3a0fb51?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
