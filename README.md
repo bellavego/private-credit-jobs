@@ -2,7 +2,7 @@
 
 Private credit, direct lending and credit investing roles at alternative asset managers and BDCs.
 
-**48 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
+**48 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
 Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (24)](#2-5-years-24) · [6+ years and senior titles (8)](#6-years-and-senior-titles-8)
 
