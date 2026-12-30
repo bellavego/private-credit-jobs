@@ -4,7 +4,7 @@ Private credit, direct lending and credit investing roles at alternative asset m
 
 **48 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
-Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (24)](#2-5-years-24) · [6+ years and senior titles (8)](#6-years-and-senior-titles-8)
+Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (24)](#2-5-years-24) · [6+ years and senior titles (8)](#6-years-and-senior-titles-8) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closing in the next 14 days (1 job)**
 
@@ -18,11 +18,11 @@ Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships an
 - [Summer Analyst, Private Debt (2028)](https://www.bellavego.com/jobs/audax-private-debt-summer-analyst-private-debt-2028-de6ad1e?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Audax Private Debt · New York, NY · posted Dec 15
 - [Analyst (or Associate) - Direct Lending](https://www.bellavego.com/jobs/golub-capital-analyst-or-associate-direct-lending-5e73c6c?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Golub Capital · Chicago, IL · posted Dec 11
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-new). 7-day trial, card needed, then $17 a month.
+**Members can open 3 newer jobs now** (internships and summer programs: 1; 2-5 years: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). 7-day trial, card needed, then $17 a month.
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**50 open postings from 27 employers on our board** (48 different jobs; some are posted once per office).
+**53 open postings from 28 employers on our board** (51 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Bain Capital (2), Carlyle Group (2), Goldman Sachs (2). 35 postings state pay.
 
@@ -95,6 +95,16 @@ Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships an
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Credit Secondaries Managing Director / Principal - Strategic Partners](https://www.bellavego.com/jobs/blackstone-credit-secondaries-managing-director-principal-strategic-partners-bbd75fd?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 10+ yrs | $200K-$300K | Dec 10 | [Apply](https://www.bellavego.com/jobs/blackstone-credit-secondaries-managing-director-principal-strategic-partners-bbd75fd?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Vice President, Special Situations, US Direct Lending PMG](https://www.bellavego.com/jobs/ares-management-via-growth-equity-interv-vice-president-special-situations-us-direct-lending-pmg-7d6f1d0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 7+ yrs | $190K-$225K | Nov 29 | [Apply](https://www.bellavego.com/jobs/ares-management-via-growth-equity-interv-vice-president-special-situations-us-direct-lending-pmg-7d6f1d0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Sponsor Finance & Direct Lending - Vice President / Associate - New York](https://www.bellavego.com/jobs/mufg-sponsor-finance-direct-lending-vice-president-associate-new-york-16656ff?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 7+ yrs | $195K-$230K | Nov 25 | [Apply](https://www.bellavego.com/jobs/mufg-sponsor-finance-direct-lending-vice-president-associate-new-york-16656ff?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
+
+## New in the last 3 days (3)
+
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+
+| Role | Location | Level | Link |
+|---|---|---|---|
+| Summer Analyst (2028) - Investment Team | Dallas, TX | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=d483387&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Senior Associate (2027) - Investment Team | Dallas, TX | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=02295b0&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Associate (2027) - Investment Team | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=58fc314&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
 
 ## How to read this list
 
