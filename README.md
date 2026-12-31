@@ -1,16 +1,16 @@
 # Private Credit and Direct Lending Jobs
 
-Private credit, direct lending and credit investing roles at alternative asset managers and BDCs.
+Private credit, direct lending and credit investing jobs in the US at asset managers, credit funds and banks. First jobs and internships come first, then 2-5 years, then senior roles.
 
-**50 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
+**50 jobs free to open, no account needed.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).
 
-Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9)
-
-**Closing in the next 14 days (1 job)**
+**Closing in the next 60 days (1 job)**
 
 - **Jan 8** · [2027 Summer Intern - Financial Institutions (Maryland)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-maryland-7133814?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-closing) · KBRA · Frederick, MD
+
+Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9)
 
 **Newest free jobs**
 
@@ -20,15 +20,13 @@ Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships an
 - [Private Credit Analyst](https://www.bellavego.com/jobs/voya-financial-private-credit-analyst-5ce4962?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Voya Financial · Atlanta, GA · posted Dec 16
 - [Summer Analyst, Private Debt (2028)](https://www.bellavego.com/jobs/audax-private-debt-summer-analyst-private-debt-2028-de6ad1e?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Audax Private Debt · New York, NY · posted Dec 15
 
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-new). Sign in with Google, no card.
-
-**Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+**Closest lists:** [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **52 open postings from 27 employers on our board** (50 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Capital Southwest (3), Bain Capital (2), Carlyle Group (2). 37 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## First jobs, 0-2 years (5)
 
@@ -131,4 +129,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/private-credit-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/private-credit-jobs/issues/new).
