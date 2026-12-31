@@ -2,7 +2,7 @@
 
 Private credit, direct lending and credit investing jobs in the US at asset managers, credit funds and banks. First jobs and internships come first, then 2-5 years, then senior roles.
 
-**50 jobs free to open, no account needed.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
+**50 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
 **A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).
 
