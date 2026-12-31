@@ -4,6 +4,8 @@ Private credit, direct lending and credit investing roles at alternative asset m
 
 **47 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (10)](#internships-and-summer-programs-10) · [2-5 years (23)](#2-5-years-23) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closing in the next 14 days (1 job)**
@@ -18,7 +20,7 @@ Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships an
 - [Summer Analyst, Private Debt (2028)](https://www.bellavego.com/jobs/audax-private-debt-summer-analyst-private-debt-2028-de6ad1e?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Audax Private Debt · New York, NY · posted Dec 15
 - [Analyst (or Associate) - Direct Lending](https://www.bellavego.com/jobs/golub-capital-analyst-or-associate-direct-lending-5e73c6c?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Golub Capital · Chicago, IL · posted Dec 11
 
-**Members can open 3 newer jobs now** (internships and summer programs: 1; 2-5 years: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). 7-day trial, card needed, then $17 a month.
+**A free account opens 3 newer jobs now** (internships and summer programs: 1; 2-5 years: 2), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). Sign in with Google, no card.
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -97,13 +99,13 @@ Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships an
 
 ## New in the last 3 days (3)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Summer Analyst (2028) - Investment Team | Dallas, TX | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=d483387&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
-| Senior Associate (2027) - Investment Team | Dallas, TX | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=02295b0&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
-| Associate (2027) - Investment Team | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=58fc314&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Summer Analyst (2028) - Investment Team | Dallas, TX | Summer 2028 | [Opens Dec 31](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d483387&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Senior Associate (2027) - Investment Team | Dallas, TX | 5+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=02295b0&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Associate (2027) - Investment Team | Dallas, TX | 3+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=58fc314&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -117,7 +119,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
