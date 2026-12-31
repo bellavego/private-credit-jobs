@@ -1,26 +1,28 @@
 # Private Credit and Direct Lending Jobs
 
-Private credit, direct lending and credit investing jobs in the US at asset managers, credit funds and banks. First jobs and internships come first, then 2-5 years, then senior roles.
+Private credit, direct lending and credit investing jobs in the US at asset managers, credit funds and banks.
 
-**50 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
+**50 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
-**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).** Free account with Google, no card. You need it to apply.
+
+**Recent free jobs**
+
+- [Senior Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-senior-associate-2027-investment-team-02295b0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Capital Southwest · Dallas, TX · 5+ yrs · posted Dec 28
+- [Senior Associate, Private Credit Investment Analytics](https://www.bellavego.com/jobs/national-life-group-senior-associate-private-credit-investment-analytics-9e5a84d?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · National Life Group · Addison, TX +2 · 4+ yrs · $141K-$206K a year · posted Dec 24
+- [Summer Analyst (Undergraduate)](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-undergraduate-096d3f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Waterfall Asset Management · New York, NY · Internship · posted Dec 23
+- [Quantitative Analyst, Private Credit](https://www.bellavego.com/jobs/point72-quantitative-analyst-private-credit-c4b1996?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Point72 · New York, NY · 1+ yr · $140K-$160K a year · posted Dec 18
+- [Private Credit Analyst](https://www.bellavego.com/jobs/voya-financial-private-credit-analyst-5ce4962?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Voya Financial · Atlanta, GA · 0-2 yrs (est.) · $85K-$95K a year · posted Dec 16
 
 **Closing in the next 60 days (1 job)**
 
-- **Jan 8** · [2027 Summer Intern - Financial Institutions (Maryland)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-maryland-7133814?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-closing) · KBRA · Frederick, MD
+- **Jan 8** · [2027 Summer Intern - Financial Institutions (Maryland)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-maryland-7133814?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-closing) · KBRA · Frederick, MD · Summer 2027 · $48K yearly rate
 
 Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9)
 
-**Newest free jobs**
-
-- [Summer Analyst (2028) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-summer-analyst-2028-investment-team-d483387?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Capital Southwest · Dallas, TX · posted Dec 28
-- [Summer Analyst (Undergraduate)](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-undergraduate-096d3f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Waterfall Asset Management · New York, NY · posted Dec 23
-- [Quantitative Analyst, Private Credit](https://www.bellavego.com/jobs/point72-quantitative-analyst-private-credit-c4b1996?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Point72 · New York, NY · posted Dec 18
-- [Private Credit Analyst](https://www.bellavego.com/jobs/voya-financial-private-credit-analyst-5ce4962?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Voya Financial · Atlanta, GA · posted Dec 16
-- [Summer Analyst, Private Debt (2028)](https://www.bellavego.com/jobs/audax-private-debt-summer-analyst-private-debt-2028-de6ad1e?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Audax Private Debt · New York, NY · posted Dec 15
-
 **Closest lists:** [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+
+First jobs and internships come first, then 2-5 years, then senior roles.
 
 **52 open postings from 27 employers on our board** (50 different jobs; some are posted once per office).
 
