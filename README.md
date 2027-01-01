@@ -20,15 +20,9 @@ Private credit, direct lending and credit investing jobs in the US at asset mana
 
 Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9)
 
-**Closest lists:** [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+**Closest lists:** [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs) · [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 First jobs and internships come first, then 2-5 years, then senior roles.
-
-**52 open postings from 27 employers on our board** (50 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Capital Southwest (3), Bain Capital (2), Carlyle Group (2). 37 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## First jobs, 0-2 years (5)
 
@@ -99,6 +93,14 @@ First jobs and internships come first, then 2-5 years, then senior roles.
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Sponsor Finance & Direct Lending - Vice President / Associate - New York](https://www.bellavego.com/jobs/mufg-sponsor-finance-direct-lending-vice-president-associate-new-york-16656ff?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 7+ yrs | $195K-$230K | Nov 25 | [Apply](https://www.bellavego.com/jobs/mufg-sponsor-finance-direct-lending-vice-president-associate-new-york-16656ff?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Principal/Senior Analyst, Opportunistic Credit Fund (NYC)](https://www.bellavego.com/jobs/robin-judson-partners-principal-senior-analyst-opportunistic-credit-fund-nyc-2490fd7?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 8+ yrs (est.) |  | Dec 19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-principal-senior-analyst-opportunistic-credit-fund-nyc-2490fd7?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Vice President, Special Situations, US Direct Lending PMG](https://www.bellavego.com/jobs/ares-management-via-growth-equity-interv-vice-president-special-situations-us-direct-lending-pmg-7d6f1d0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 7+ yrs | $190K-$225K | Nov 29 | [Apply](https://www.bellavego.com/jobs/ares-management-via-growth-equity-interv-vice-president-special-situations-us-direct-lending-pmg-7d6f1d0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
+
+## This list in numbers
+
+**52 open postings from 27 employers on our board** (50 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Capital Southwest (3), Bain Capital (2), Carlyle Group (2). 37 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
