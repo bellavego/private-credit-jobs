@@ -4,7 +4,7 @@ Private credit, direct lending and credit investing jobs in the US at asset mana
 
 **50 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).** Free account with Google, no card. You need it to apply.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 3 newest roles here now ([titles](#new-in-the-last-3-days-3)).
 
 **Posted since Dec 22: 11 jobs**
 
@@ -18,7 +18,7 @@ Private credit, direct lending and credit investing jobs in the US at asset mana
 
 - **Jan 8** · [2027 Summer Intern - Financial Institutions (Maryland)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-maryland-7133814?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-closing) · KBRA · Frederick, MD · Summer 2027 · $48K yearly rate
 
-Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9)
+Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closest lists:** [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs) · [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -94,9 +94,19 @@ First jobs and internships come first, then 2-5 years, then senior roles.
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Principal/Senior Analyst, Opportunistic Credit Fund (NYC)](https://www.bellavego.com/jobs/robin-judson-partners-principal-senior-analyst-opportunistic-credit-fund-nyc-2490fd7?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 8+ yrs (est.) |  | Dec 19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-principal-senior-analyst-opportunistic-credit-fund-nyc-2490fd7?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.firm) | [Vice President, Special Situations, US Direct Lending PMG](https://www.bellavego.com/jobs/ares-management-via-growth-equity-interv-vice-president-special-situations-us-direct-lending-pmg-7d6f1d0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.role) | New York, NY | 7+ yrs | $190K-$225K | Nov 29 | [Apply](https://www.bellavego.com/jobs/ares-management-via-growth-equity-interv-vice-president-special-situations-us-direct-lending-pmg-7d6f1d0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.apply) |
 
+## New in the last 3 days (3)
+
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.new-trial) with a Google account, no card.
+
+| Role | Location | Level | Link |
+|---|---|---|---|
+| Associate - Capital Solutions Group - Private Credit Solutions Pod, West Palm Beach | West Palm Beach, FL | 3+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=15649e6&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Financial Analyst (Lateral) - Capital Solutions Group - Private Credit Solutions, West Palm Beach | West Palm Beach, FL | 2+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0a796c9&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+| Vice President - Capital Solutions Group - Private Credit Solutions Pod, West Palm Beach | West Palm Beach, FL | 6+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/private-credit?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=64f37d0&utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.locked-trial) |
+
 ## This list in numbers
 
-**52 open postings from 27 employers on our board** (50 different jobs; some are posted once per office).
+**55 open postings from 28 employers on our board** (53 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Capital Southwest (3), Bain Capital (2), Carlyle Group (2). 37 postings state pay.
 
