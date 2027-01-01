@@ -18,6 +18,8 @@ Private credit, direct lending and credit investing jobs in the US at asset mana
 
 - **Jan 8** · [2027 Summer Intern - Financial Institutions (Maryland)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-maryland-7133814?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-closing) · KBRA · Frederick, MD · Summer 2027 · $48K yearly rate
 
+**Coming back to this list?** Bookmark it.
+
 Jump to: [First jobs, 0-2 years (5)](#first-jobs-0-2-years-5) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (25)](#2-5-years-25) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closest lists:** [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027) · [Credit Analyst Jobs and Underwriting Jobs](https://github.com/bellavego/credit-analyst-jobs) · [Fixed Income Jobs and Credit Research Jobs](https://github.com/bellavego/fixed-income-jobs) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [Restructuring and Distressed Jobs](https://github.com/bellavego/restructuring-distressed-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
@@ -110,7 +112,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 **Employers with the most open roles:** KBRA (4), Ares Management (3), Blackstone (3), Capital Southwest (3), Bain Capital (2), Carlyle Group (2). 37 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/private-credit-jobs/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -122,7 +124,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.trial) with a Google account, no card.
