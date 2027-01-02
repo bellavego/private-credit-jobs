@@ -6,13 +6,15 @@ Private credit, direct lending and credit investing jobs in the US at asset mana
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 3 newest roles here now ([titles](#new-in-the-last-3-days-3)).
 
-**Posted since Dec 22: 12 jobs**
+**Recent free jobs**
 
+- [Quantitative Analyst, Private Credit](https://www.bellavego.com/jobs/point72-quantitative-analyst-private-credit-c4b1996?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Point72 · New York, NY · 1+ yr · $140K-$160K a year · posted Dec 18
+- [Private Credit Analyst](https://www.bellavego.com/jobs/voya-financial-private-credit-analyst-5ce4962?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Voya Financial · Atlanta, GA · 0-2 yrs (est.) · $85K-$95K a year · posted Dec 16
 - [Summer Analyst (Undergraduate)](https://www.bellavego.com/jobs/waterfall-asset-management-summer-analyst-undergraduate-096d3f0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Waterfall Asset Management · New York, NY · Internship · posted Dec 23
-- [Senior Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-senior-associate-2027-investment-team-02295b0?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Capital Southwest · Dallas, TX · 5+ yrs · posted Dec 28
-- [Senior Associate, Private Credit Investment Analytics](https://www.bellavego.com/jobs/national-life-group-senior-associate-private-credit-investment-analytics-9e5a84d?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · National Life Group · Addison, TX +2 · 4+ yrs · $141K-$206K a year · posted Dec 24
+- [Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-associate-2027-investment-team-58fc314?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · Capital Southwest · Dallas, TX · 3+ yrs · posted Dec 28
 - [Senior Associate, ABF/Asset-Backed Finance / Structured Credit](https://www.bellavego.com/jobs/orix-corporation-usa-senior-associate-abf-asset-backed-finance-structured-credit-d0e0d40?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · ORIX Corporation USA · New York, NY · 3+ yrs · $120K-$140K a year · posted Dec 23
-- [Systematic Credit Strategies Research - Associate](https://www.bellavego.com/jobs/smbc-systematic-credit-strategies-research-associate-b4a4ab5?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.top-free) · SMBC · New York, NY · 2+ yrs · $115K-$180K a year · posted Dec 22
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/private-credit-internships-2027). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 60 days (2 jobs)**
 
@@ -127,6 +129,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=private-credit-jobs&utm_content=private-credit-jobs.answers).
 
